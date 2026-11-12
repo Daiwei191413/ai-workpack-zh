@@ -24,6 +24,7 @@
 
 ## 内容
 
+- [AI 硬件设计 Skill 清单](AI硬件设计Skill清单.md)：4 个原创 OrCAD / Allegro Skill、4 个合规 Fork 及安装方法。
 - [OrCAD / Allegro PCB AI 工作流](orcad-allegro-pcb-ai-workflow/README.md)：Cadence 工程审查、设计验收和制造交接。
 
 - [工作规则](工作规则.md)：任务选择、操作范围与验收状态。
