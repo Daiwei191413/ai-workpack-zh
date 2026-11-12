@@ -24,6 +24,8 @@
 
 ## 内容
 
+- [OrCAD / Allegro PCB AI 工作流](orcad-allegro-pcb-ai-workflow/README.md)：Cadence 工程审查、设计验收和制造交接。
+
 - [工作规则](工作规则.md)：任务选择、操作范围与验收状态。
 - [角色](角色/)：六类中文工作方法。
 - [模板](模板/)：仓库评估、任务验收和交接记录。
